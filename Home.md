@@ -1,1 +1,1 @@
-Welcome to the BraveSurvival wiki!
+猛男生存
